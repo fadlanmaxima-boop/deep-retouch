@@ -1,6 +1,6 @@
 # Deep Retouch End User License Agreement
 
-Last updated: 10 December 2026
+Last updated: 11 December 2026
 
 Deep Retouch ("the Software") is made by SkemaStudio ("we", "us"). This agreement is between you and SkemaStudio. By installing, signing in to or using the Software, you accept it. If you do not accept it, do not install or use the Software.
 
@@ -18,7 +18,9 @@ Only SkemaStudio may publish or distribute the Software. The official sources ar
 
 ## 3. Your photos
 
-You keep all rights to your photos and your edits. The Software processes photos on your computer. It does not upload your photos or edits to us, and we claim no rights in them.
+You keep all rights to your photos and your edits. The Software processes photos on your computer. Unless you join the quality program below, it does not upload your photos or edits to us. We claim no ownership of your photos.
+
+Quality program (optional). If you choose to join, by ticking the box on the license screen or turning it on in the account menu, then each time you export a photo from a folder you have selected, the Software sends us a before copy and an after copy of that photo (longest side up to 1,536 pixels, without location or camera data) together with your edit settings. You grant SkemaStudio a non-exclusive, worldwide, royalty-free license to store and use these copies only to train, test and improve Deep Retouch. We store them privately, do not sell them, do not share them with other companies and do not publish them. By joining, you confirm that you have the rights to these photos and permission from the people shown in them. The program is off unless you turn it on. You can turn it off, limit it to certain folders, or delete everything you have sent at any time in the account menu; deleting your account deletes it too. Copies already used to train a model may remain reflected in that model, but are no longer stored.
 
 ## 4. What you may not do
 
@@ -79,7 +81,7 @@ This agreement is governed by the laws of the Republic of Indonesia. Disputes wi
 
 # Perjanjian Lisensi Pengguna Akhir Deep Retouch
 
-Terakhir diperbarui: 10 Desember 2026
+Terakhir diperbarui: 11 Desember 2026
 
 Deep Retouch ("Perangkat Lunak") dibuat oleh SkemaStudio ("kami"). Perjanjian ini berlaku antara Anda dan SkemaStudio. Dengan memasang, masuk ke, atau menggunakan Perangkat Lunak, Anda menerima perjanjian ini. Jika Anda tidak menerimanya, jangan memasang atau menggunakan Perangkat Lunak.
 
@@ -97,7 +99,9 @@ Hanya SkemaStudio yang boleh menerbitkan atau menyebarkan Perangkat Lunak. Sumbe
 
 ## 3. Foto Anda
 
-Anda tetap memegang seluruh hak atas foto dan hasil edit Anda. Perangkat Lunak memproses foto di komputer Anda. Foto dan hasil edit tidak diunggah ke kami, dan kami tidak mengklaim hak apa pun atasnya.
+Anda tetap memegang seluruh hak atas foto dan hasil edit Anda. Perangkat Lunak memproses foto di komputer Anda. Kecuali Anda ikut program kualitas di bawah, foto dan hasil edit tidak diunggah ke kami. Kami tidak mengklaim kepemilikan atas foto Anda.
+
+Program kualitas (pilihan). Jika Anda memilih ikut, dengan mencentang kotak di layar lisensi atau menyalakannya di menu akun, maka setiap kali Anda mengekspor foto dari folder yang Anda pilih, Perangkat Lunak mengirim ke kami salinan sebelum dan salinan sesudah foto tersebut (sisi terpanjang paling besar 1.536 piksel, tanpa data lokasi dan data kamera) beserta setelan edit Anda. Anda memberi SkemaStudio lisensi non-eksklusif, berlaku di seluruh dunia, dan tanpa royalti untuk menyimpan dan memakai salinan tersebut hanya untuk melatih, menguji, dan meningkatkan Deep Retouch. Kami menyimpannya secara privat, tidak menjualnya, tidak membagikannya kepada perusahaan lain, dan tidak menerbitkannya. Dengan ikut, Anda menyatakan memiliki hak atas foto tersebut dan izin dari orang-orang yang ada di dalamnya. Program ini mati kecuali Anda menyalakannya. Anda dapat mematikannya, membatasinya ke folder tertentu, atau menghapus semua yang sudah dikirim kapan saja lewat menu akun; menghapus akun juga menghapusnya. Salinan yang sudah dipakai melatih suatu model dapat tetap tercermin di model tersebut, tetapi tidak lagi disimpan.
 
 ## 4. Larangan
 
